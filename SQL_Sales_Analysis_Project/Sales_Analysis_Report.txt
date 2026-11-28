@@ -1,0 +1,51 @@
+
+SQL-BASED SALES DATA ANALYSIS REPORT
+====================================
+
+1. BUSINESS PERFORMANCE
+
+Total Revenue: INR 569,800.00
+Total Orders: 15.0
+Total Units Sold: 41.0
+Average Order Value: INR 37,986.67
+
+2. PRODUCT PERFORMANCE
+
+   product  total_quantity  total_revenue
+    Laptop               7         385000
+    Mobile               8         160000
+Headphones              10          15000
+     Mouse              10           5000
+  Keyboard               6           4800
+
+3. REGIONAL PERFORMANCE
+
+region  total_orders  total_revenue
+  Pune             5         223600
+Mumbai             5         179200
+ Delhi             5         167000
+
+4. MONTHLY SALES PERFORMANCE
+
+sales_month  total_orders  monthly_revenue
+    2026-01             5           235700
+    2026-02             5           104100
+    2026-03             5           230000
+
+5. CUSTOMER PERFORMANCE
+
+customer  total_orders  total_revenue
+    Amit             3         152000
+   Priya             3         118000
+   Karan             2         113200
+   Rahul             3          67000
+    Neha             2          63000
+   Sneha             2          56600
+
+6. TOP-SELLING PRODUCT
+
+product  units_sold
+  Mouse          10
+
+====================================
+Report generated using SQL and SQLite.
